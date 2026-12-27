@@ -1,20 +1,31 @@
-<h1 align="center">Hi 👋, I'm Owen Russell</h1>
-<h3 align="center">Bachelor of Science Computer Science</h3>
+# Hi, I'm Owen Russell
 
-- 🏢💻 Current Role: **Cybersecurity Software Engineer at Lockheed Martin** 
+I'm a Cyber Software Engineer II at Lockheed Martin. I work on Linux infrastructure, build automation and defensive cybersecurity. Outside work, I build AI coding agents and real-time trading systems, and run open-weight models on local hardware.
 
-- 🔭 Currently developing an **iOS Application for Life Planning**
+## What I'm working on
 
-- 🌱 Learning: **Reverse Engineering, Forensics, Penetration Testing, Operating System Design, Infrastructure Automation, CI/CD & DevOps, System Architecture, RHEL8+**
+**Autonomous coding agent pipeline** (private for now)
+- Turns GitHub issues into tested pull requests that I review and merge
+- A separate review agent re-runs the tests, flags defects and sends work back to be fixed
+- The pipeline runs the tests itself, so it never relies on a model saying they passed
+- Runs on Claude and self-hosted models (Gemma 4, Qwen 3.6) through llama.cpp
 
-- 🪀 Playing around with **HacktheBox**
+**Real-time prediction market arbitrage system** (private)
+- Watches live prices across markets and acts when the same outcome is priced differently
+- Sub-second median time from signal to order
+- Sizes positions by available liquidity, enforces exposure limits, and halts if a hedge fails
+- Built with Python, SQLite and Linux
 
-<!--- 📫 How to reach me **oweny.russell@gmail.com** --->
+## Public projects
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://www.leetcode.com/orussell" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg" alt="orussell" height="30" width="40" /></a>
-</p>
+- [tree-walk-interpreter](https://github.com/oyrussell/tree-walk-interpreter): an interpreter for the Lox language, written in Python with Gabe Kroeger and based on [Crafting Interpreters](https://craftinginterpreters.com/)
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.haskell.org/" target="_blank" rel="noreferrer"> <img src="https://upload.wikimedia.org/wikipedia/commons/1/1c/Haskell-Logo.svg" alt="haskell" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://www.photoshop.com/en" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/photoshop/photoshop-line.svg" alt="photoshop" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> </p>
+## Tools I use
+
+- **Languages:** Python, Bash, TypeScript, JavaScript, C, C++, Java, SQL
+- **Infrastructure:** Linux (RHEL 8), Ansible, Podman, Kubernetes, VMware ESXi/vSphere, AWS, GitLab CI
+- **AI:** Claude Code, llama.cpp, agent workflows, self-hosted open-weight models
+
+## Contact
+
+[LinkedIn](https://www.linkedin.com/in/oyrussell/)
